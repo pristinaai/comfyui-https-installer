@@ -1,0 +1,132 @@
+COMFYUI API + HTTPS INSTALLER
+END USER LICENSE AGREEMENT (EULA) AND TERMS OF USE
+
+Last updated: June 2026
+
+Please read these Terms carefully before installing or using this software installer ("Installer").
+
+By clicking "Install", checking the acceptance box, or otherwise using the Installer, you agree to be bound by this End User License Agreement ("Agreement"). If you do not agree, do not install or use the Installer.
+
+
+1. PARTIES AND DEFINITIONS
+
+"Providers" means Pristina, IRLABS, Autorun, and their respective affiliates, officers, directors, employees, contractors, licensors, and agents.
+
+"Installer" means this ComfyUI API + HTTPS setup package, including its scripts, configuration files, documentation, and any updates we may provide.
+
+"Third-Party Software" means software, services, models, custom nodes, workflows, packages, dependencies, or other materials not owned by the Providers, including but not limited to ComfyUI, Caddy, Tailscale, Python, Python packages, AI models, and ComfyUI custom nodes.
+
+"You" means the individual or entity installing or using the Installer.
+
+
+2. LICENSE GRANT FOR THE INSTALLER ONLY
+
+Subject to this Agreement, the Providers grant you a limited, non-exclusive, non-transferable, revocable license to use the Installer itself solely to help set up and configure ComfyUI and related components on computers you own or control.
+
+This Agreement does not grant you any license to Third-Party Software. Third-Party Software is owned by its respective authors, maintainers, licensors, or rights holders and is governed by its own separate license terms.
+
+You may not:
+  - reverse engineer, decompile, or attempt to extract source code except where law expressly permits;
+  - remove proprietary notices from the Installer or any Third-Party Software;
+  - sublicense, sell, rent, or redistribute the Installer as a standalone product; or
+  - use the Installer in violation of applicable law or third-party rights.
+
+
+3. WHAT THE INSTALLER DOES
+
+The Installer may, based on your choices:
+  - install or configure ComfyUI and related runtime files;
+  - download models, custom nodes, workflows, or settings you enable;
+  - install or configure Third-Party Software such as Caddy or Tailscale;
+  - modify, replace, or back up batch files and configuration on your system;
+  - create shortcuts, startup tasks, logs, and local network/API endpoints.
+
+You are responsible for reviewing the install summary before proceeding.
+
+
+4. THIRD-PARTY SOFTWARE, LICENSES, AND OWNERSHIP
+
+The Providers do not own ComfyUI, Caddy, Tailscale, Python, third-party Python packages, AI models, custom nodes, workflows, or other Third-Party Software unless expressly stated otherwise.
+
+The Installer may make it easier for you to download, install, configure, or launch Third-Party Software, but it does not change the ownership, copyright, trademark, licensing, warranty, or support terms of that Third-Party Software.
+
+Before installing or using any Third-Party Software, you should review and agree to that project's own license, terms of use, documentation, privacy policy, and security guidance. If you do not agree to a third-party license or term, do not install or use that Third-Party Software.
+
+You are solely responsible for determining whether your use of Third-Party Software, models, custom nodes, outputs, and related content is allowed for your intended purpose, including commercial use, redistribution, hosted/API use, and regulated use cases.
+
+The Providers do not provide legal, licensing, security, operational, or technical support for Third-Party Software unless separately agreed in writing.
+
+
+5. NO WARRANTIES
+
+THE INSTALLER IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.
+
+THE PROVIDERS DISCLAIM ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+THE PROVIDERS DO NOT WARRANT THAT THE INSTALLER WILL BE ERROR-FREE, UNINTERRUPTED, SECURE, OR FREE OF HARMFUL COMPONENTS, OR THAT IT WILL MEET YOUR REQUIREMENTS OR PRODUCE ANY PARTICULAR RESULT.
+
+
+6. LIMITATION OF LIABILITY
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW:
+
+(a) THE PROVIDERS SHALL NOT BE LIABLE FOR ANY PROBLEMS, ISSUES, FAILURES, DEFECTS, DELAYS, DATA LOSS, SECURITY INCIDENTS, HARDWARE DAMAGE, SOFTWARE DAMAGE, BUSINESS INTERRUPTION, LOSS OF PROFITS, LOSS OF GOODWILL, OR ANY OTHER DAMAGES ARISING OUT OF OR RELATED TO THE INSTALLER OR ITS USE, WHETHER BASED IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER THEORY.
+
+(b) WITHOUT LIMITING THE FOREGOING, THE PROVIDERS ARE NOT RESPONSIBLE FOR DAMAGES ARISING FROM:
+    (i)   your use of or inability to use the Installer;
+    (ii)  files downloaded, installed, modified, overwritten, or removed;
+    (iii) changes to your computer, network, firewall, certificates, startup items, or accounts;
+    (iv)  Third-Party Software or services, including ComfyUI, Caddy, Tailscale, Python, Python packages, models, custom nodes, and workflows;
+    (v)   content generated, processed, stored, or transmitted using installed software;
+    (vi)  exposure of local or remote API endpoints, including through HTTPS, Tailscale, or other proxies you enable; or
+    (vii) your failure to maintain backups or review install settings.
+
+(c) IF ANY LIABILITY IS FOUND NOTWITHSTANDING THE ABOVE, THE PROVIDERS' TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATED TO THE INSTALLER SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID FOR THE INSTALLER, IF ANY, OR (B) ZERO U.S. DOLLARS (US$0).
+
+
+7. YOUR RESPONSIBILITIES
+
+You agree that you are solely responsible for:
+  - reading and understanding what will be installed before proceeding;
+  - maintaining backups of your data, models, and existing files;
+  - reviewing and complying with all Third-Party Software licenses and terms;
+  - ensuring you have the legal right to install, use, modify, expose, host, or redistribute any software, models, custom nodes, workflows, outputs, and content involved;
+  - securing your device, accounts, API keys, network access, and generated outputs;
+  - configuring access controls appropriate to your use case;
+  - complying with applicable laws, export rules, and third-party license terms; and
+  - any use of AI-generated content or outputs produced after installation.
+
+
+8. NO PROFESSIONAL ADVICE
+
+The Installer is a convenience tool only. It does not provide legal, medical, financial, security, or other professional advice. You should obtain appropriate professional advice for your situation.
+
+
+9. INDEMNIFICATION
+
+To the fullest extent permitted by law, you agree to defend, indemnify, and hold harmless the Providers from and against any claims, damages, losses, liabilities, costs, and expenses (including reasonable legal fees) arising out of or related to:
+  - your use of the Installer;
+  - your breach of this Agreement; or
+  - your violation of law or the rights of any third party in connection with your use of installed software or content.
+
+
+10. TERMINATION
+
+You may stop using the Installer at any time. This Agreement terminates automatically if you breach it. Sections intended to survive termination, including Sections 4 through 9 and 11 through 13, will continue to apply.
+
+
+11. CHANGES
+
+The Providers may update this Agreement from time to time. The version displayed during your installation session applies to that session.
+
+
+12. GENERAL
+
+If any provision of this Agreement is held unenforceable, the remaining provisions will remain in effect. The Providers' failure to enforce any right is not a waiver. This Agreement constitutes the entire agreement between you and the Providers regarding the Installer and supersedes prior understandings on that subject.
+
+
+13. ACCEPTANCE
+
+IF YOU DO NOT AGREE TO THIS AGREEMENT, DO NOT INSTALL OR USE THE INSTALLER.
+
+By proceeding, you confirm that you are at least 18 years old (or the age of majority in your jurisdiction), that you have authority to accept this Agreement, and that you have read and agree to be bound by it.

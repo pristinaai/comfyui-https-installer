@@ -1,0 +1,6 @@
+﻿{
+  "comfyuiArchiveUrl": "https://github.com/comfyanonymous/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z",
+  "comfyuiArchiveNote": "Official ComfyUI Windows portable NVIDIA package. Edit this URL for AMD, Intel, or older NVIDIA CUDA builds.",
+  "caddyDownloadUrl": "https://caddyserver.com/api/download?os=windows&arch=amd64",
+  "tailscaleMsiUrl": "https://pkgs.tailscale.com/stable/tailscale-setup-latest-amd64.msi"
+}

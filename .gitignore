@@ -1,0 +1,20 @@
+# Optional bundled ComfyUI payload (large; ship separately if needed)
+payload/
+
+# Installer runtime output (created at install location, not in repo)
+logs/
+installer-state.json
+*.log
+
+# Downloaded binaries during local testing
+bin/
+*.7z
+*.zip
+*.msi
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.cursor/

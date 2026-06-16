@@ -1,0 +1,10 @@
+[
+  {
+    "name": "example-node-disabled",
+    "enabled": false,
+    "type": "zip",
+    "url": "https://github.com/example/node/archive/refs/heads/main.zip",
+    "destination": "ComfyUI\\custom_nodes\\example-node",
+    "install_requirements": false
+  }
+]

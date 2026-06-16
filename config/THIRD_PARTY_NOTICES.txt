@@ -1,0 +1,44 @@
+THIRD-PARTY SOFTWARE NOTICES
+
+This installer is a convenience tool. It can help download, install, configure,
+or launch software and content that Pristina, IRLABS, and Autorun do not own.
+
+You should review each third-party project's license, terms, documentation,
+privacy policy, and security guidance before installing or using it.
+
+Common third-party components this installer may interact with include:
+
+  - ComfyUI
+    Project: https://github.com/comfyanonymous/ComfyUI
+    Portable install docs: https://docs.comfy.org/installation/comfyui_portable_windows
+    Review the project's license and documentation before use.
+
+  - Caddy
+    Project: https://caddyserver.com/
+    Source: https://github.com/caddyserver/caddy
+    Review the project's license and documentation before use.
+
+  - Tailscale
+    Project: https://tailscale.com/
+    Review Tailscale's license, terms, privacy policy, and account requirements
+    before use.
+
+  - Python and Python packages
+    Review the Python license and the license of each package installed into
+    the embedded Python environment.
+
+  - AI models
+    Review each model's license before downloading or using it. Some models
+    restrict commercial use, redistribution, hosted/API use, or specific content
+    generation use cases.
+
+  - ComfyUI custom nodes
+    Review each custom node's license and security implications before enabling
+    it. Custom nodes can execute code and install additional dependencies.
+
+  - Workflows and settings
+    Review any bundled or downloaded workflow/settings files before using them.
+
+If you add more third-party software, models, custom nodes, workflows, or
+dependencies to this installer, update this file with the relevant project,
+license, and review information.

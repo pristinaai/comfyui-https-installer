@@ -1,0 +1,9 @@
+[
+  {
+    "name": "example-checkpoint-disabled",
+    "enabled": false,
+    "url": "https://example.com/model.safetensors",
+    "destination": "ComfyUI\\models\\checkpoints\\model.safetensors",
+    "sha256": ""
+  }
+]
